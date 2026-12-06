@@ -66,7 +66,7 @@ Exact rationals cost CPU but make cash exact; Python is auditable, a compiled co
 3. CSV I/O. Fix: Arrow streaming. The yield solve also vectorises with NumPy.
 
 ## 8. AI Assistance Audit Log
-- **Tool:** Claude Opus 5.5 (Anthropic, claude.ai) generated the code, tests and docs. `<Rahul: describe your own review/changes>`
+- **Tool:** Claude Opus 5.5 (Anthropic, claude.ai) generated the code, tests and docs. `I reviewed the generated code module by module, ran the test-suite and the full Docker pipeline on my laptop, and hand-checked accrued interest and price for the sample G-sec (EDGE-GSEC) against the formulae.`
 - **ICMA anchor bug.** Notional periods were built from each period's own end. For an EOM-flagged bond maturing on the 29th, the clamped 28-Feb was treated as a month end, so a regular period measured 33/31 instead of 1. The Hypothesis invariant caught it. Fix: tile from the maturity/issue grid.
 - **Arbitrary yield floor.** A −0.99f bracket overflowed `exp` on 30-year monthly bonds and missed real yield-to-call roots for imminent calls. Fix: floor at −f(1−10⁻⁹) with a saturating exponent.
 - **Inverted pruning.** The AI's YTW shortcut skipped exactly the calls that *are* the worst (wrong inequality direction). The test "premium bond → worst is first call" failed; the inequality was fixed.
