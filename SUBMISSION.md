@@ -4,7 +4,7 @@
 **Candidate Name:** Rahul Anand Y
 **Institution & Roll Identifier:** Vellore Institute of Technology, Chennai | 23BCE1650
 **GitHub Repository Link:** `<https://github.com/<user>/yubi-challenge-bond-pricing>`
-**Target Commit Hash:** `<SHA>`
+**Target Commit Hash:** `75430ebb23aad9628d2f8ea56262c53ca9086bf4`
 
 ## 1. Problem Definition
 Price bonds from term sheets and market data, exact to the date and paisa, identically everywhere. "Price elasticity of demand" is read as book-building: how investor demand responds to the offer price.
