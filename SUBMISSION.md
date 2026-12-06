@@ -3,7 +3,7 @@
 **Submission Header:** Problem 1 – High-Precision Bond Pricing Engine
 **Candidate Name:** Rahul Anand Y
 **Institution & Roll Identifier:** Vellore Institute of Technology, Chennai | 23BCE1650
-**GitHub Repository Link:** `<https://github.com/RAY-Cold/yubi-challenge->`
+**GitHub Repository Link:** `https://github.com/RAY-Cold/yubi-challenge-`
 **Target Commit Hash:** `75430ebb23aad9628d2f8ea56262c53ca9086bf4`
 
 ## 1. Problem Definition
