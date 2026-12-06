@@ -1,0 +1,50 @@
+{
+ "name": "INR-GSEC-ZERO (illustrative)",
+ "interpolation": "log_linear_df",
+ "points": [
+  {
+   "tenor_years": 0.25,
+   "zero_rate": 0.0655
+  },
+  {
+   "tenor_years": 0.5,
+   "zero_rate": 0.066
+  },
+  {
+   "tenor_years": 1,
+   "zero_rate": 0.0668
+  },
+  {
+   "tenor_years": 2,
+   "zero_rate": 0.0675
+  },
+  {
+   "tenor_years": 3,
+   "zero_rate": 0.068
+  },
+  {
+   "tenor_years": 5,
+   "zero_rate": 0.0688
+  },
+  {
+   "tenor_years": 7,
+   "zero_rate": 0.0694
+  },
+  {
+   "tenor_years": 10,
+   "zero_rate": 0.07
+  },
+  {
+   "tenor_years": 15,
+   "zero_rate": 0.0708
+  },
+  {
+   "tenor_years": 20,
+   "zero_rate": 0.0712
+  },
+  {
+   "tenor_years": 30,
+   "zero_rate": 0.0715
+  }
+ ]
+}

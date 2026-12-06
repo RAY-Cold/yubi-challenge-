@@ -1,0 +1,64 @@
+[
+ {
+  "bond_id": "EDGE-GSEC",
+  "issue_size": 5000000000,
+  "bids": [
+   {
+    "investor": "INV00",
+    "amount": 500000000,
+    "min_yield": 0.066
+   },
+   {
+    "investor": "INV01",
+    "amount": 750000000,
+    "min_yield": 0.0665
+   },
+   {
+    "investor": "INV02",
+    "amount": 1000000000,
+    "min_yield": 0.067
+   },
+   {
+    "investor": "INV03",
+    "amount": 1250000000,
+    "min_yield": 0.0675
+   },
+   {
+    "investor": "INV04",
+    "amount": 1500000000,
+    "min_yield": 0.0679
+   },
+   {
+    "investor": "INV05",
+    "amount": 900000000,
+    "min_yield": 0.0682
+   },
+   {
+    "investor": "INV06",
+    "amount": 1100000000,
+    "min_yield": 0.069
+   },
+   {
+    "investor": "INV07",
+    "amount": 400000000,
+    "min_yield": 0.07
+   }
+  ]
+ },
+ {
+  "bond_id": "EDGE-LEAP-EOM",
+  "issue_size": 10000000000,
+  "bids": [
+   {
+    "investor": "A",
+    "amount": 1000000000,
+    "min_yield": 0.071
+   },
+   {
+    "investor": "B",
+    "amount": 2000000000,
+    "min_yield": 0.073
+   }
+  ]
+ }
+]

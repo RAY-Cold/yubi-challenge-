@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools==75.8.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bondpricer"
+version = "1.0.0"
+description = "Deterministic, high-precision fixed-income bond pricing engine (Yubi campus challenge, Problem 1)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []          # runtime uses the Python standard library only
+
+[project.optional-dependencies]
+dev = ["pytest==8.3.5", "hypothesis==6.131.0", "pytest-cov==6.1.1"]
+
+[project.scripts]
+bondpricer = "bondpricer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"
